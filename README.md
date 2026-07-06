@@ -1,4 +1,4 @@
-<p align="center">
+<div align="center">
   
   ![](https://komarev.com/ghpvc/?username=blaxkbeard&style=flat-square&color=0D1117&label=watchers)
 
