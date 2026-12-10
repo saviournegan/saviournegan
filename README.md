@@ -5,7 +5,7 @@
 
 
 
-<img width="720" height="720" alt="download (9)" src="https://github.com/user-attachments/assets/099d27d3-430a-4e44-bb98-68f8a33c9452" />
+wip.
 
 
 <!--
